@@ -32,10 +32,10 @@ A multi-page responsive pharmacy consultancy website built in the `medicine/` su
 - Experience: 15 years
 
 ## Launch checklist
-1. Replace the consultant portrait placeholder with an approved photograph.
+1. The generated pharmacist portrait is installed as an illustrative image, not represented as a verified likeness of Pharm. Joseph Amobi. Replace it with the consultant’s own approved photograph before launch if the site should identify him visually.
 2. A branded SVG logo has been recreated from the supplied sign design and is used in the navigation and homepage hero. Replace it with the official vector master if the company has one.
 3. Confirm exact credential wording and supporting evidence before publishing.
-4. Provide the company's actual city/state address for the About/Contact pages.
+4. Confirm the company’s actual Nigerian city/state if a physical base is to be published. The current wording accurately says based in Nigeria and serving nationwide online; no city has been assumed.
 5. Verify each service against the consultant's professional competence and applicable Pharmacy Council of Nigeria requirements.
 6. Review the privacy policy and terms against actual business data practices and applicable Nigerian law.
 7. Test the public GitHub Pages URL after deployment.
