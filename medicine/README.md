@@ -33,7 +33,7 @@ A multi-page responsive pharmacy consultancy website built in the `medicine/` su
 
 ## Launch checklist
 1. Replace the consultant portrait placeholder with an approved photograph.
-2. Replace the text-based temporary brand mark with a clean standalone logo asset if available. The uploaded logo reference is a wall-sign photograph rather than a transparent logo file.
+2. A branded SVG logo has been recreated from the supplied sign design and is used in the navigation and homepage hero. Replace it with the official vector master if the company has one.
 3. Confirm exact credential wording and supporting evidence before publishing.
 4. Provide the company's actual city/state address for the About/Contact pages.
 5. Verify each service against the consultant's professional competence and applicable Pharmacy Council of Nigeria requirements.
