@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emilywryt24-wq.github.io/Peter/medicine/sitemap.xml
