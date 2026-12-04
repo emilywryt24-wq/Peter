@@ -40,3 +40,5 @@ body{background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif
 .field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(244,189,25,.22);border-color:#d4a20c}
 @media(max-width:900px){.heroGrid{grid-template-columns:1fr 1fr}.navin{gap:10px}.brand img{width:205px}}
 @media(max-width:650px){.wrap{width:min(100% - 30px,560px)}.heroGrid{grid-template-columns:1fr}.hero{padding:38px 0}.hero h1{font-size:43px}.heroPhoto{height:340px;border-radius:18px 18px 60px 18px}.consultPhoto{height:320px}.section{padding:54px 0}.navin{min-height:0}.links{gap:14px}.links a{font-size:12px}.brand img{max-width:70vw}.pagehero{padding:42px 0}}
+
+.imageNote{position:absolute;left:14px;bottom:12px;padding:6px 9px;background:#071d3dcc;color:#fff;border-radius:7px;font-size:10px;letter-spacing:.02em}.heroPhoto{position:relative}
