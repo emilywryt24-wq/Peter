@@ -1,0 +1,11 @@
+{
+  "name": "360° Medicine Patients’ Right Ltd.",
+  "short_name": "360° Medicine",
+  "description": "Patient-centred pharmacy consultancy based in Abuja, Nigeria, serving clients nationwide online.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf8",
+  "theme_color": "#14243c",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
