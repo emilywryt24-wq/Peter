@@ -1,4 +1,4 @@
-# 360° Medicine Patients’ Right Ltd.
+# 360° PATIENTS' RIGHT MEDICINE LTD.
 
 A multi-page responsive pharmacy consultancy website built in the `medicine/` subdirectory of the existing Peter Dev. repository. The existing portfolio homepage at the repository root has been preserved.
 
@@ -28,8 +28,8 @@ A multi-page responsive pharmacy consultancy website built in the `medicine/` su
 ## Contact
 - WhatsApp: `09134258914` — `https://wa.me/2349134258914`
 - Telegram: `@PRMLTD` — `https://t.me/PRMLTD`
-- Lead consultant: Pharm. Joseph Amobi
-- Experience: 15 years
+- Lead consultant: Rx Joe
+- Experience: 8 years
 
 ## Deployment and launch status
 - All 12 website pages are committed to the `main` branch under `medicine/`.
@@ -39,7 +39,7 @@ A multi-page responsive pharmacy consultancy website built in the `medicine/` su
 - GitHub Pages automatically started a deployment for the latest commit; check the Actions run before announcing the site as live.
 
 ## Launch checklist
-1. The generated pharmacist portrait is installed as an illustrative image, not represented as a verified likeness of Pharm. Joseph Amobi. Replace it with the consultant’s own approved photograph before launch if the site should identify him visually.
+1. The generated pharmacist portrait is installed as an illustrative image, not represented as a verified likeness of Rx Joe. Replace it with the consultant’s own approved photograph before launch if the site should identify him visually.
 2. A branded SVG logo has been recreated from the supplied sign design and is used in the navigation and homepage hero. Replace it with the official vector master if the company has one.
 3. Confirm exact credential wording and supporting evidence before publishing.
 4. Confirm the company’s actual Nigerian city/state if a physical base is to be published. The public-facing website now identifies Abuja, Nigeria as the business base and describes online-first nationwide coverage.
